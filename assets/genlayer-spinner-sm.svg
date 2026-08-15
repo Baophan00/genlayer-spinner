@@ -1,0 +1,14 @@
+<!-- GenLayer Spinner — Lens of Justice (sm: 24x24) -->
+<!-- 3 concentric rings: outer = validator diversity, middle = consensus building, inner = verdict pulse -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-label="GenLayer spinner">
+  <circle cx="12" cy="12" r="10.5" fill="none" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4 34" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="12" cy="12" r="7.5" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 22" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="360 12 12" to="0 12 12" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="12" cy="12" r="3" fill="#f97316">
+    <animate attributeName="r" values="2;3;2" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

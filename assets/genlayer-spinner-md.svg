@@ -1,0 +1,13 @@
+<!-- GenLayer Spinner — Lens of Justice (md: 48x48) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" aria-label="GenLayer spinner">
+  <circle cx="24" cy="24" r="21" fill="none" stroke="#4f46e5" stroke-width="3" stroke-dasharray="8 69" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="24" cy="24" r="15" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="10 50" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="360 24 24" to="0 24 24" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="24" cy="24" r="6" fill="#f97316">
+    <animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
